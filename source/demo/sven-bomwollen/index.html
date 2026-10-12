@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sven Bømwøllen — JS port</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #000; height: 100%; }
+  #stage { display: flex; align-items: center; justify-content: center; height: 100vh; }
+  /* 640×480 display (SetDisplayMode(640,480,16), sub_410541 IDA:7590). */
+  /* Fullscreen exclusive mode: the 640×480 image fills the monitor; scaled
+     aspect-correct to the viewport (mouse coords are rescaled in boot.js). */
+  canvas { background: #000; image-rendering: pixelated; display: block;
+           width: min(100vw, calc(100vh * 4 / 3)); height: auto; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="screen" width="640" height="480"></canvas>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
