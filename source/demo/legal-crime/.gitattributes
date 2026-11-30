@@ -1,0 +1,3 @@
+# Preserve original game data and generated bundles byte for byte.
+assets/** -text -diff
+js/** -text -diff
